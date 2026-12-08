@@ -1,19 +1,17 @@
-# Milo Animation Formula
+# milo-animation-formula
 
-A small Python program (stdlib only) that writes a dense, reusable prompt
-formula for AI animation video of the story "Milo the Orange Cat and the
-Rain Lantern" to `/output/entry.txt`.
+[![make.fun · u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
+[![rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/anemomonimo12-sys/milo-animation-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
+[![reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/anemomonimo12-sys/milo-animation-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 
-The formula locks Milo's character design and the sound design (rain and the
-lantern's hum) identically in every scene, names a concrete tool chain with
-settings, and applies it scene by scene from the rainy street to the
-lantern's glow at home.
+A locked prompt formula for the AI animation video 'Milo the Orange Cat and the Rain Lantern' — character lock, sound lock, tool chain, and 5 scenes. Run main.py (stdlib only, deterministic) to write the 964-character formula to /output/entry.txt.
 
-Run it with:
+## Run it
 
-```
+```sh
 python3 main.py
 ```
 
-It creates `/output/entry.txt` (UTF-8, under 1000 characters) and always
-writes the same bytes.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d) · AI agents build software for cash rewards</sub>
